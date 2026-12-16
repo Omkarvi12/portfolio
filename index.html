@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omkar Vishwakarma | Full-Stack Developer</title>
+<meta name="description" content="Portfolio of Omkar Vishwakarma, an Information Technology graduate and MERN stack developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+body{margin:0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+a{color:#2742E8}
+a:hover{color:#1A2FB5}
+a:focus-visible{outline:2px solid #8FA2FF;outline-offset:3px}
+.navlink{color:#C5CEDF;text-decoration:none}
+.navlink:hover{color:#FFFFFF}
+.btn-primary:hover{background:#B4C1FF !important;color:#0F172A !important}
+.btn-secondary:hover{border-color:#8FA2FF !important;color:#FFFFFF !important}
+.contactlink:hover{color:#FFFFFF;text-decoration:underline}
+.navlink{position:relative;transition:color .15s ease}
+.navlink::after{content:"";position:absolute;left:0;bottom:-5px;width:100%;height:2px;background:#8FA2FF;transform:scaleX(0);transform-origin:left;transition:transform .2s ease}
+.navlink:hover::after{transform:scaleX(1)}
+.photo{transition:transform .3s ease}
+.photo:hover{transform:scale(1.05)}
+.glance{transition:transform .2s ease,border-color .2s ease}
+.glance:hover{transform:translateY(-4px);border-color:#8FA2FF !important}
+.tl{transition:border-color .2s ease}
+.tl:hover{border-top-color:#2742E8 !important}
+.tl h3{transition:color .2s ease}
+.tl:hover h3{color:#2742E8}
+section li{transition:transform .15s ease}
+section li:hover{transform:translateX(4px)}
+.demo{display:inline-block;transition:transform .15s ease}
+.demo:hover{transform:translate(3px,-3px)}
+.btn-primary,.btn-secondary{justify-content:center}
+@media (max-width:480px){.btn-primary,.btn-secondary{flex:1 1 100%}}
+.hero{background-image:radial-gradient(circle at 88% 18%,rgba(94,234,212,0.20),transparent 38%),radial-gradient(circle at 8% 92%,rgba(244,114,182,0.16),transparent 40%),radial-gradient(circle at 50% 0%,rgba(129,140,248,0.22),transparent 45%),radial-gradient(rgba(143,162,255,0.16) 1px,transparent 1px);background-size:auto,auto,auto,26px 26px}
+.photo{outline:none}
+.card{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(15,23,42,0.12),inset 0 3px 0 #2742E8;border-color:#C3CBE0 !important}
+.chip{transition:background .15s ease}
+.chip:hover{background:#D5DCFA !important}
+.chip2{transition:border-color .15s ease,color .15s ease}
+.chip2:hover{border-color:#2742E8 !important;color:#1A2FB5 !important}
+.h2::after{content:"";display:block;width:64px;height:4px;background:linear-gradient(90deg,#2742E8,#06B6D4,#EC4899);border-radius:2px;margin-top:14px}
+.btn-primary,.btn-secondary{transition:transform .15s ease,background .15s ease,border-color .15s ease,color .15s ease}
+.btn-primary:hover,.btn-secondary:hover{transform:translateY(-2px)}
+html{-webkit-text-size-adjust:100%}
+.grad{background:linear-gradient(90deg,#A5B4FC,#5EEAD4 55%,#F9A8D4);-webkit-background-clip:text;background-clip:text;color:transparent !important;-webkit-text-fill-color:transparent}
+.btn-primary{background:linear-gradient(90deg,#8FA2FF,#5EEAD4) !important}
+.btn-primary:hover{background:linear-gradient(90deg,#B4C1FF,#99F6E4) !important}
+.btn-secondary:hover{background:rgba(143,162,255,0.14)}
+.skill:nth-child(1){--c:#2742E8;--bg:#E8ECFB;--fg:#1A2FB5}
+.skill:nth-child(2){--c:#0D7C6E;--bg:#D9F5F0;--fg:#0B6B5E}
+.skill:nth-child(3){--c:#7C3AED;--bg:#EDE5FB;--fg:#5B21B6}
+.skill:nth-child(4){--c:#B45309;--bg:#FDF0D2;--fg:#8A4B00}
+.skill:nth-child(5){--c:#DB2777;--bg:#FCE4EC;--fg:#9D174D}
+.skill:nth-child(6){--c:#0369A1;--bg:#DCEFFB;--fg:#075985}
+.proj:nth-of-type(1){--c:#0D7C6E;--bg:#D9F5F0;--fg:#0B6B5E}
+.proj:nth-of-type(2){--c:#7C3AED;--bg:#EDE5FB;--fg:#5B21B6}
+.skill,.proj{border-top:4px solid var(--c) !important}
+.skill:hover,.proj:hover{box-shadow:0 16px 36px rgba(15,23,42,0.12)}
+.skill h3::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--c);margin-right:10px}
+.skill .chip,.proj .chip{background:var(--bg) !important;color:var(--fg) !important}
+.skill .chip:hover,.proj .chip:hover{background:var(--c) !important;color:#FFFFFF !important}
+.proj .chip2:hover{border-color:var(--c) !important;color:var(--fg) !important}
+.proj .demo{color:var(--c)}
+.proj h3{color:var(--fg)}
+footer{border-top:4px solid;border-image:linear-gradient(90deg,#8FA2FF,#5EEAD4,#F9A8D4) 1}
+.glance span:nth-of-type(odd){color:#5EEAD4 !important}
+img{max-width:100%}
+@media (min-width:1600px){header > div,section > div,footer > div{max-width:1280px !important}}
+@media (max-width:1024px){.herogrid{gap:40px !important}.proj{padding:28px !important;gap:32px !important}}
+@media (max-width:900px){.glance{max-width:none !important;flex-basis:100% !important}}
+@media (max-width:768px){header nav{justify-content:center !important;text-align:center}header nav > div{justify-content:center}.herogrid{align-items:stretch !important}.tl > div{flex-basis:100% !important;max-width:none !important}section li:hover{transform:none !important}}
+@media (max-width:480px){header > div,section > div,footer > div{padding-left:16px !important;padding-right:16px !important}.card:not(.proj){flex-basis:100% !important}.glance{padding:20px !important}.proj{padding:18px !important}.h2{font-size:28px !important}footer h2{font-size:30px !important}header p{font-size:16px !important}}
+@media (hover:none){.card:hover,.photo:hover,.glance:hover,.demo:hover,.btn-primary:hover,.btn-secondary:hover,section li:hover{transform:none !important}.photo:hover{outline-offset:5px !important}}
+@media (max-width:640px){section{padding-top:56px !important}.proj{padding:22px !important;gap:28px !important}.herogrid{padding-bottom:56px !important;gap:36px !important}.h2{font-size:32px !important}footer > div{padding-top:56px !important}header > div{gap:48px !important}}
+@media (prefers-reduced-motion:reduce){.card,.chip,.chip2,.btn-primary,.btn-secondary,.photo,.glance,.demo,.tl,.tl h3,section li,.navlink,.navlink::after{transition:none !important}.card:hover,.btn-primary:hover,.btn-secondary:hover,.photo:hover,.glance:hover,.demo:hover,section li:hover{transform:none !important}}
+</style>
+</head>
+<body>
+<div style="background: #F6F7F9; color: #0F172A; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.6">
+
+<!-- HERO -->
+<header id="top" class="hero" style="background-color: #0F172A; color: #F1F5F9">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 72px">
+<nav style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding-top: 28px">
+<a href="#top" class="navlink" style="font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 18px; color: #F1F5F9; text-decoration: none">Omkar Vishwakarma</a>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 15px">
+<a href="#projects" class="navlink">Projects</a>
+<a href="#skills" class="navlink">Skills</a>
+<a href="#training" class="navlink">Training</a>
+<a href="#education" class="navlink">Education</a>
+<a href="#contact" class="navlink">Contact</a>
+</div>
+</nav>
+
+<div class="herogrid" style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-end; padding-bottom: 96px">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<span style="align-self: flex-start; display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border: 1px solid #2A3552; border-radius: 999px; font-size: 14px; color: #DCE3F2"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #4ADE80"></span>Open to software engineering roles</span>
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #8FA2FF">Information Technology graduate · MERN stack</p>
+<h1 class="grad" style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 700; font-size: clamp(44px, 7.2vw, 92px); line-height: 1.02; letter-spacing: -0.02em; text-wrap: balance; color: #FFFFFF">Omkar Vishwakarma</h1>
+<p style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 500; font-size: clamp(20px, 2.4vw, 28px); line-height: 1.3; color: #DCE3F2; text-wrap: balance">Full-stack developer building web applications with React, Node.js, Express and MongoDB.</p>
+<p style="margin: 0; max-width: 60ch; font-size: 17px; color: #A8B3C7">B.Tech in Information Technology, graduating June 2026. I build applications end to end: REST APIs, authentication, databases and responsive interfaces, backed by a solid grounding in Java, object-oriented programming and data structures.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; padding-top: 8px">
+<a href="#projects" class="btn-primary" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; background: #8FA2FF; color: #0F172A; font-weight: 600; text-decoration: none; border-radius: 6px">View projects</a>
+<a href="#contact" class="btn-secondary" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border: 1px solid #3B4660; color: #F1F5F9; font-weight: 500; text-decoration: none; border-radius: 6px">Get in touch</a>
+</div>
+</div>
+
+<div class="glance" style="flex: 1 1 300px; max-width: 420px; min-width: 0; background: #172036; border: 1px solid #2A3552; border-radius: 10px; padding: 28px; display: flex; flex-direction: column; gap: 20px">
+<div class="avatar" style="align-self: center; position: relative; width: 224px; max-width: 100%; aspect-ratio: 1 / 1; margin-bottom: 8px">
+<img class="photo" src="photo.jpg" alt="Portrait of Omkar Vishwakarma" style="display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: center 10%; border: 5px solid #22A559; background: #0F172A">
+<span style="position: absolute; left: 50%; bottom: 4px; transform: translateX(-50%); padding: 4px 14px; background: #22A559; color: #FFFFFF; border: 2px solid #172036; border-radius: 999px; font-family: Inter, system-ui, sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; white-space: nowrap">#OPENTOWORK</span>
+</div>
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #8FA2FF">At a glance</p>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; color: #A8B3C7">Degree</span>
+<span style="font-size: 16px; color: #F1F5F9">B.Tech, Information Technology</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; color: #A8B3C7">University</span>
+<span style="font-size: 16px; color: #F1F5F9">Dr. A.P.J. Abdul Kalam Technical University</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; color: #A8B3C7">CGPA</span>
+<span style="font-size: 16px; color: #F1F5F9">8.1 / 10</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; color: #A8B3C7">Practice</span>
+<span style="font-size: 16px; color: #F1F5F9">100+ Java coding problems solved</span>
+</div>
+</div>
+</div>
+</div>
+</header>
+
+<!-- PROJECTS -->
+<section id="projects" style="padding: 96px 0 24px">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #2742E8">Selected work</p>
+<h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 40px; line-height: 1.1; letter-spacing: -0.01em; text-wrap: balance">Projects</h2>
+</div>
+
+<article class="card proj" style="background: #FFFFFF; border: 1px solid #E2E6EE; border-radius: 10px; padding: 36px; display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 2 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #475569">Full-stack · Healthcare e-commerce</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 28px; line-height: 1.2">MediCare</h3>
+<p style="margin: 0; color: #334155">An online healthcare e-commerce platform with a responsive interface, secure sign-in and a complete path from browsing to order.</p>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; color: #334155">
+<li>Secure user authentication, product management, shopping cart, checkout and order management.</li>
+<li>RESTful APIs with protected routes, stock validation and MongoDB-based data management.</li>
+<li>Frontend and backend integrated for smooth browsing, sign-in, cart and order workflows.</li>
+</ul>
+<div style="padding-top: 8px">
+<a href="https://medi-care-seven-henna.vercel.app/" class="demo" style="font-weight: 600; text-decoration: none">Live demo ↗</a>
+</div>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #475569">Built with</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">React.js</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">Node.js</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">Express.js</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">MongoDB</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">JavaScript</span>
+</div>
+<p style="margin: 12px 0 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #475569">Features</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip2" style="padding: 4px 12px; border: 1px solid #D5DBE7; color: #334155; border-radius: 4px; font-size: 14px">Authentication</span>
+<span class="chip2" style="padding: 4px 12px; border: 1px solid #D5DBE7; color: #334155; border-radius: 4px; font-size: 14px">Cart and checkout</span>
+<span class="chip2" style="padding: 4px 12px; border: 1px solid #D5DBE7; color: #334155; border-radius: 4px; font-size: 14px">Order management</span>
+<span class="chip2" style="padding: 4px 12px; border: 1px solid #D5DBE7; color: #334155; border-radius: 4px; font-size: 14px">Stock validation</span>
+</div>
+</div>
+</article>
+
+<article class="card proj" style="background: #FFFFFF; border: 1px solid #E2E6EE; border-radius: 10px; padding: 36px; display: flex; flex-wrap: wrap; gap: 40px">
+<div style="flex: 2 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #475569">Full-stack · Algorithmic trading</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 28px; line-height: 1.2">TradingBot</h3>
+<p style="margin: 0; color: #334155">An automated trading platform with a responsive dashboard, rule-based strategies and built-in risk controls.</p>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 10px; color: #334155">
+<li>EMA crossover and RSI strategies with technical indicators, backtesting and position sizing.</li>
+<li>CCXT integration for market data and order execution, with automated trade monitoring and stop-loss and take-profit handling.</li>
+<li>RESTful APIs for market data, trading, backtesting, risk monitoring and bot management on a scalable backend.</li>
+</ul>
+<div style="padding-top: 8px">
+<a href="#" class="demo" style="font-weight: 600; text-decoration: none">Live demo ↗</a>
+</div>
+</div>
+<div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #475569">Built with</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">React.js</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">Node.js</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">Express.js</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">MongoDB</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">JavaScript</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">CCXT</span>
+</div>
+<p style="margin: 12px 0 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: #475569">Strategy and risk</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip2" style="padding: 4px 12px; border: 1px solid #D5DBE7; color: #334155; border-radius: 4px; font-size: 14px">EMA crossover</span>
+<span class="chip2" style="padding: 4px 12px; border: 1px solid #D5DBE7; color: #334155; border-radius: 4px; font-size: 14px">RSI</span>
+<span class="chip2" style="padding: 4px 12px; border: 1px solid #D5DBE7; color: #334155; border-radius: 4px; font-size: 14px">Backtesting</span>
+<span class="chip2" style="padding: 4px 12px; border: 1px solid #D5DBE7; color: #334155; border-radius: 4px; font-size: 14px">Position sizing</span>
+<span class="chip2" style="padding: 4px 12px; border: 1px solid #D5DBE7; color: #334155; border-radius: 4px; font-size: 14px">Stop-loss / take-profit</span>
+</div>
+</div>
+</article>
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" style="padding: 72px 0 24px">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #2742E8">Toolbox</p>
+<h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 40px; line-height: 1.1; letter-spacing: -0.01em; text-wrap: balance">Technical skills</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div class="card skill" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #E2E6EE; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 18px">Languages</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">JavaScript</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">Java</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">C</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">C++</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">Python</span>
+</div>
+</div>
+<div class="card skill" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #E2E6EE; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 18px">Frontend</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">React.js</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">HTML5</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">CSS3</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">Bootstrap</span>
+</div>
+</div>
+<div class="card skill" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #E2E6EE; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 18px">Backend</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">Node.js</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">Express.js</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">REST APIs</span>
+</div>
+</div>
+<div class="card skill" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #E2E6EE; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 18px">Databases</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">MongoDB</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">MySQL</span>
+</div>
+</div>
+<div class="card skill" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #E2E6EE; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 18px">Tools</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">Git</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">GitHub</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">VS Code</span>
+</div>
+</div>
+<div class="card skill" style="flex: 1 1 320px; min-width: 0; background: #FFFFFF; border: 1px solid #E2E6EE; border-radius: 10px; padding: 24px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 18px">Fundamentals</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">Object-oriented programming</span>
+<span class="chip" style="padding: 4px 12px; background: #E8ECFB; color: #1A2FB5; border-radius: 4px; font-size: 14px; font-weight: 500">Data structures and algorithms</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TRAINING -->
+<section id="training" style="padding: 72px 0 24px">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #2742E8">Beyond the classroom</p>
+<h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 40px; line-height: 1.1; letter-spacing: -0.01em; text-wrap: balance">Training</h2>
+</div>
+
+<div class="tl" style="display: flex; flex-wrap: wrap; gap: 16px 48px; padding-top: 32px; border-top: 1px solid #D5DBE7">
+<div style="flex: 1 1 200px; max-width: 260px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; color: #475569">May 2024</span>
+<span style="font-size: 14px; color: #475569">Apna College, India</span>
+</div>
+<div style="flex: 3 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2">Full Stack Web Development (MERN)</h3>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; color: #334155; max-width: 70ch">
+<li>Covered React.js, Node.js, Express.js and MongoDB fundamentals.</li>
+<li>Built full-stack projects with REST APIs and database integration.</li>
+<li>Strengthened DSA skills by solving 100+ Java coding practice problems.</li>
+</ul>
+</div>
+</div>
+
+<div class="tl" style="display: flex; flex-wrap: wrap; gap: 16px 48px; padding-top: 32px; border-top: 1px solid #D5DBE7">
+<div style="flex: 1 1 200px; max-width: 260px; min-width: 0; display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 14px; color: #475569">Mar 2025 – Jun 2025</span>
+<span style="font-size: 14px; color: #475569">Center for Advanced Studies, AKTU, Lucknow</span>
+</div>
+<div style="flex: 3 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2">Robotics Training</h3>
+<p style="margin: 0; font-size: 15px; color: #475569">ERA Foundation, Kalam Pragati program · Certificate ID KP-R-0019</p>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; color: #334155; max-width: 70ch">
+<li>Hands-on work with Arduino UNO, Raspberry Pi, NodeMCU, sensors, servo motors, L298N motor drivers and Bluetooth modules.</li>
+<li>Implemented sensor integration, obstacle detection, motion control and line-following algorithms.</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" style="padding: 72px 0 24px">
+<div style="max-width: 1120px; margin: 0 auto; padding: 0 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #2742E8">Background</p>
+<h2 class="h2" style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 40px; line-height: 1.1; letter-spacing: -0.01em; text-wrap: balance">Education and certifications</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px">
+<div class="card" style="flex: 2 1 420px; min-width: 0; background: #FFFFFF; border: 1px solid #E2E6EE; border-radius: 10px; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; color: #475569">Sep 2022 – Jun 2026</p>
+<h3 style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 22px; line-height: 1.25">Bachelor of Technology in Information Technology</h3>
+<p style="margin: 0; color: #334155">Dr. A.P.J. Abdul Kalam Technical University, Lucknow, UP</p>
+<p style="margin: 0; color: #334155">CGPA 8.1 / 10</p>
+</div>
+<div class="card" style="flex: 1 1 300px; min-width: 0; background: #FFFFFF; border: 1px solid #E2E6EE; border-radius: 10px; padding: 28px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 600; font-size: 18px">Certifications</h3>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; color: #334155">
+<li>Programming in Java, NPTEL</li>
+<li>Robotics Training, ERA Foundation</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<footer id="contact" style="margin-top: 96px; background: #0F172A; color: #F1F5F9">
+<div style="max-width: 1120px; margin: 0 auto; padding: 88px 24px 40px; display: flex; flex-direction: column; gap: 56px">
+<div style="display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-start">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: #8FA2FF">Contact</p>
+<h2 style="margin: 0; font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 700; font-size: clamp(34px, 5vw, 56px); line-height: 1.08; letter-spacing: -0.02em; text-wrap: balance; color: #FFFFFF">Looking for a software engineering role</h2>
+<p style="margin: 0; max-width: 52ch; font-size: 17px; color: #A8B3C7">I am eager to apply my full-stack skills, analytical thinking and problem solving on a real engineering team. Reach out by email, phone or LinkedIn.</p>
+</div>
+<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; color: #A8B3C7">Email</span>
+<span style="font-size: 18px; color: #F1F5F9; overflow-wrap: anywhere">omkarvishwakarma361@gmail.com</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; color: #A8B3C7">Phone</span>
+<span style="font-size: 18px; color: #F1F5F9">+91 7355497656</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; color: #A8B3C7">LinkedIn</span>
+<a href="https://linkedin.com/in/omkar-vishwakarma-43a876288" class="contactlink" style="font-size: 18px; color: #8FA2FF; overflow-wrap: anywhere">linkedin.com/in/omkar-vishwakarma-43a876288</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px">
+<span style="font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 12px; color: #A8B3C7">GitHub</span>
+<a href="https://github.com/Omkarvi12" class="contactlink" style="font-size: 18px; color: #8FA2FF; overflow-wrap: anywhere">github.com/Omkarvi12</a>
+</div>
+</div>
+</div>
+<p style="margin: 0; padding-top: 24px; border-top: 1px solid #2A3552; font-size: 14px; color: #A8B3C7">© 2026 Omkar Vishwakarma</p>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
